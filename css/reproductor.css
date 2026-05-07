@@ -1,0 +1,110 @@
+#main-reproductor {
+    background-image: url("../imgs/lgrey008.jpg");
+    padding: 30px 0;
+}
+
+#flex-video {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 20px;
+    width: 95%;
+    margin: 0 auto;
+}
+
+
+#reproductor {
+    display: inline-block;
+    width: 95%;
+    max-width: 720px;
+    margin: 20px auto;
+    padding: 10px;
+    background: #999999;
+    border: 1px solid #666666;
+    border-radius: 5px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+}
+
+
+#reproductor video, #medio {
+    display: block;
+    width: 95%;
+    max-width: 720px;
+    height: auto;
+    margin: 5px;
+    background: #000;
+}
+
+
+#controles-video {
+    background-color: #fdd051;
+    padding: 15px;
+    /* width: 120px; */
+    border-radius: 0px;
+    display: inline-block;
+    vertical-align: top;
+    flex-direction: column;
+    align-items: center;
+}
+
+#controles-video label {
+    display: block;
+    margin: 10px 0 5px 0;
+    font-weight: bold;
+    font-family: Arial, sans-serif;
+    font-size: 0.9em;
+}
+
+input[type="button"] {
+    width: 90px;
+    margin: 5px 0;
+    display: block;
+    background: linear-gradient(to bottom, #f06529, #e34c26);
+    border: 1px solid #c43d1b;
+    border-radius: 5px;
+    padding: 8px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    text-transform: lowercase;
+}
+
+input[type="button"]:hover {
+    background: linear-gradient(to bottom, #ff6529, #f34c26);
+}
+
+
+#barra {
+    width: 95%;
+    max-width: 705px;
+    margin: 10px auto 0 auto;
+    height: 20px;
+    border: 1px solid #CCCCCC;
+    background: #EEEEEE;
+    position: relative;
+    padding: 0;
+}
+/* Media query para botones barra de navegación del reproductor */
+@media (max-width: 970px) {
+    #controles-video input[type="button"] {
+        display: inline-block;
+    }
+}
+
+#progreso {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0px;
+    height: 100%;
+    background: rgba(0,0,150,.3);
+}
+
+#footer {
+    clear: both;
+    background-color: rgb(0, 132, 255);
+    color: white;
+    text-align: center;
+    padding: 20px;
+    width: 100%;
+}
